@@ -1,0 +1,21 @@
+[package]
+name = "svod-plugin-scheduler"
+version = "0.1.0"
+edition = "2024"
+description = "Periodic task scheduling for the SVOD PostgreSQL job queue."
+license = "Apache-2.0"
+repository = "https://github.com/svod-platform/svod-plugin-scheduler"
+publish = false
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+
+[dependencies]
+anyhow = "1"
+async-trait = "0.1"
+axum = "0.8.9"
+svod-kernel = { version = "0.4", path = "../svod-kernel" }
+svod-plugin-jobs-pg = { version = "0.3", path = "../svod-plugin-jobs-pg" }
+tokio = { version = "1.55.0", features = ["rt", "macros", "sync", "time"] }
+tracing = "0.1"
