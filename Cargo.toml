@@ -5,7 +5,6 @@ edition = "2024"
 description = "Periodic task scheduling for the SVOD PostgreSQL job queue."
 license = "Apache-2.0"
 repository = "https://github.com/svod-platform/svod-plugin-scheduler"
-publish = false
 
 [lints.clippy]
 unwrap_used = "deny"
